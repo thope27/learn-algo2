@@ -1,0 +1,27 @@
+ALGORITHM sum_distinc_element 
+VAR
+    arrayNums1 : ARRAY_OF INTERGER[N];
+    arrayNums2 : ARRAY_OF INTERGER[K];
+    distinctSum: INTERGER :=0
+BEGIN
+    FOR i FROM 0 TO N - 1 STEP step  DO
+        IF (arrayNums1[i] NOT IN arrayNums2) THEN
+            distinctSum :=distinctSum + arrayNums1[i]
+        END_IF
+    END_FOR
+
+    FOR j FROM 0 TO K - 1 STEP step  DO
+        IF (arrayNums2[j] NOT IN arrayNums2) THEN
+            distinctSum := distinctSum + arrayNums2[j]
+        END_IF
+    END_FOR
+
+    RETURN distinctSum
+END
+
+ALGORITHM algorithm_name
+VAR
+    set_declarations
+BEGIN
+    set_instructions
+END
